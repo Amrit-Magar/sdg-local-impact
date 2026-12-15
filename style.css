@@ -1,0 +1,66 @@
+:root {
+    --main-color: #176b50;
+    --light-color: #e1eee8;
+    --page-background: #f4f7f5;
+    --text-color: #222;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: var(--page-background);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--main-color);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background-color: var(--light-color);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: var(--main-color);
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+}
