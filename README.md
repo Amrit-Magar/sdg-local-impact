@@ -1,1 +1,39 @@
-# sdg-local-impact
+# Water Supply in Muskan Chowk
+
+## About the project
+
+This is a student project about water supply availability and reliability in Muskan Chowk, Kapan, Kathmandu. It is connected to **Sustainable Development Goal 6: Clean Water and Sanitation**.
+
+The project will collect local information about the water sources people use, how often water is supplied, how long each supply lasts and how reliable it is.
+
+## Why this topic?
+
+Water is needed for daily household activities such as drinking, cooking and cleaning. Looking at how regularly water is available can help describe the situation in the local area.
+
+## Intended audience
+
+The main audience is people living in and around Muskan Chowk, along with anyone interested in local water supply and SDG 6.
+
+## Current website features
+
+- A short introduction to the project.
+- An explanation of SDG 6 and why water availability matters.
+- A global drinking-water statistic with a link to the World Health Organization.
+- A section prepared for the local water supply records.
+- A responsive layout for smaller screens.
+
+## Technology
+
+The project is being built with HTML5, CSS3 and plain JavaScript, without front-end frameworks.
+
+## Project status
+
+The website structure and introductory content are in place. Local records have not been added yet; they will be included after the information has been collected and checked.
+
+## Source
+
+- World Health Organization, [Drinking-water](https://www.who.int/news-room/fact-sheets/detail/Drinking-water).
+
+## Repository
+
+[View the project on GitHub](https://github.com/Amrit-Magar/sdg-local-impact)
