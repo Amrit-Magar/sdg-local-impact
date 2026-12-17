@@ -48,13 +48,23 @@ AI assistance was used for planning, explanations, code review and drafting some
 
 ## Day 3 – 17 December 2026
 
-### Planned work (not started yet)
-- Prepare the structure for `data.json`, without adding invented research records.
-- Create `sources.md` to record the origin and collection date for each real record.
-- Prepare a simple collection sheet covering the required fields: anonymous record ID, water source, supply days per week, supply duration, reliability and date checked.
-- Check that the planned JSON structure can be loaded later with JavaScript `fetch()`.
-- Update the project documentation to reflect only work that has actually been completed.
-- Commit and push the completed Day 3 changes.
+### Work completed
+- Created an empty `data.json` file ready for genuine local records. No sample records were added.
+- Created `sources.md` with a source-entry template for documenting where and when each record is collected.
+- Created `DATA_COLLECTION_TEMPLATE.md` with the fields needed for the local study and a blank record form.
+- Included privacy guidance: use anonymous IDs and general locations, not names, phone numbers or exact home addresses.
+- Updated the README to explain the purpose of the three data-collection files and make clear that the dataset is still empty.
+- Kept the progress log honest: preparing the collection process is complete, but collecting the 15 real records is still pending.
+
+### Work still to do
+- Collect at least 15 genuine local water-supply records.
+- Add each verified record to `data.json` and its source details to `sources.md`.
+- Load the records using JavaScript `fetch()`.
+- Build the search, category filter, sorting, summary and favourites features.
+- Add and validate the report/update form.
+- Complete accessibility checks, testing and the remaining assignment requirements.
+- Publish and test the website with GitHub Pages.
+- Prepare `NETWORK.md`, the required screenshots and the AI usage log.
 
 ### Important
-At least 15 local records must come from genuine checks or conversations. No sample or made-up records will be presented as collected research.
+The collection sheet and source template are preparation materials only. They do not count as collected research. At least 15 local records must come from genuine checks or conversations; no sample or made-up records will be presented as collected data.
