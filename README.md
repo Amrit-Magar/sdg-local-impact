@@ -37,3 +37,12 @@ The website structure and introductory content are in place. Local records have 
 ## Repository
 
 [View the project on GitHub](https://github.com/Amrit-Magar/sdg-local-impact)
+
+
+## Data collection files
+
+- `data.json` is the data file that will hold the collected records. It is currently empty because local research has not yet been collected.
+- `sources.md` records the origin and collection date for each real record.
+- `DATA_COLLECTION_TEMPLATE.md` is the blank field sheet for collecting the local information.
+
+No sample records have been presented as real research.
