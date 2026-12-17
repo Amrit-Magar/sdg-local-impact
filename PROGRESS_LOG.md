@@ -45,3 +45,16 @@ This log records work that has actually been completed. Planned work is kept sep
 
 ### Assistance note
 AI assistance was used for planning, explanations, code review and drafting some website content. The student should review the wording, understand the code and make their own edits before submission. The separate `AI_LOG.md` will record the required prompts and examples of assistance accurately.
+
+## Day 3 – 17 December 2026
+
+### Planned work (not started yet)
+- Prepare the structure for `data.json`, without adding invented research records.
+- Create `sources.md` to record the origin and collection date for each real record.
+- Prepare a simple collection sheet covering the required fields: anonymous record ID, water source, supply days per week, supply duration, reliability and date checked.
+- Check that the planned JSON structure can be loaded later with JavaScript `fetch()`.
+- Update the project documentation to reflect only work that has actually been completed.
+- Commit and push the completed Day 3 changes.
+
+### Important
+At least 15 local records must come from genuine checks or conversations. No sample or made-up records will be presented as collected research.
