@@ -68,3 +68,29 @@ AI assistance was used for planning, explanations, code review and drafting some
 
 ### Important
 The collection sheet and source template are preparation materials only. They do not count as collected research. At least 15 local records must come from genuine checks or conversations; no sample or made-up records will be presented as collected data.
+
+## Day 4 – 18 December 2026
+
+### Work completed
+- Added 15 fictional demo entries to `data.json` to test the page. They are clearly labelled as demo data and are not survey results.
+- Used anonymous sample IDs rather than inventing named respondents.
+- Linked the external `script.js` file to the page with the `defer` attribute.
+- Used JavaScript `fetch()` to load the JSON file and check the response.
+- Used an async function and `await` to wait for the data.
+- Created one HTML article card for each record using a template literal and DOM methods.
+- Added a friendly status message for loading and failed data requests.
+- Added a visible warning that the sample entries are fictional and must be replaced before submission.
+- Used CSS Grid for the record cards and kept responsive layouts for different screen widths.
+- Updated the README to describe the current demo functionality.
+
+### Work still to do
+- Replace all demo entries with at least 15 genuine local records and document their sources.
+- Add search, category filtering, sorting and a summary calculated with `reduce`.
+- Add favourites using `localStorage`.
+- Build and validate the report/update form, including saving new records.
+- Add event delegation for card interactions.
+- Test the website, accessibility and responsive layouts.
+- Publish and test the website with GitHub Pages; complete `NETWORK.md` and `AI_LOG.md`.
+
+### Data integrity note
+The 15 entries in `data.json` are invented test examples only. They must not be described as collected survey responses or submitted as real research.
