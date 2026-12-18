@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Water Supply in Muskan Chowk</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -70,17 +71,15 @@
 
         <section id="records">
             <h2>Water Supply Records</h2>
-            <p>
-                This section will show the information collected
-                from different local supply points in Muskan Chowk.
-                It will include details such as water source, supply
-                days, supply duration and reliability.
+            <p class="demo-warning">
+                DEMO DATA ONLY: These 15 entries are fictional examples
+                used to test the website. They are not survey results
+                and must be replaced with real information before submission.
             </p>
-            <p>
-                No local results are shown yet because the information
-                still needs to be collected. The records will be added
-                once they have been checked.
+            <p id="records-status" role="status" aria-live="polite">
+                Loading records...
             </p>
+            <div id="records-list" class="records-grid"></div>
         </section>
     </main>
 
