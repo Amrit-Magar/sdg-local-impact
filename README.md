@@ -19,7 +19,7 @@ The main audience is people living in and around Muskan Chowk, along with anyone
 - A short introduction to the project.
 - An explanation of SDG 6 and why water availability matters.
 - A global drinking-water statistic with a link to the World Health Organization.
-- A section prepared for the local water supply records.
+- A records section that currently loads clearly labelled fictional demo entries from `data.json`.
 - A responsive layout for smaller screens.
 
 ## Technology
@@ -28,7 +28,7 @@ The project is being built with HTML5, CSS3 and plain JavaScript, without front-
 
 ## Project status
 
-The website structure and introductory content are in place. Local records have not been added yet; they will be included after the information has been collected and checked.
+The website can now load and display 15 fictional demo entries from `data.json` using JavaScript `fetch()`. These are for development and testing only, not survey findings. They must be replaced with at least 15 genuine local records before submission.
 
 ## Source
 
