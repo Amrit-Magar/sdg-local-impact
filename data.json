@@ -1,2 +1,137 @@
 [
+    {
+        "id": "D01",
+        "area": "Muskan Chowk - Sample Area 1",
+        "source": "Municipal line",
+        "daysPerWeek": 4,
+        "durationMinutes": 45,
+        "reliability": "Irregular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D02",
+        "area": "Muskan Chowk - Sample Area 2",
+        "source": "Municipal line",
+        "daysPerWeek": 5,
+        "durationMinutes": 60,
+        "reliability": "Mostly regular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D03",
+        "area": "Muskan Chowk - Sample Area 3",
+        "source": "Tanker",
+        "daysPerWeek": 2,
+        "durationMinutes": 30,
+        "reliability": "Irregular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D04",
+        "area": "Muskan Chowk - Sample Area 4",
+        "source": "Municipal line",
+        "daysPerWeek": 3,
+        "durationMinutes": 40,
+        "reliability": "Irregular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D05",
+        "area": "Muskan Chowk - Sample Area 5",
+        "source": "Private well",
+        "daysPerWeek": 7,
+        "durationMinutes": 120,
+        "reliability": "Mostly regular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D06",
+        "area": "Muskan Chowk - Sample Area 6",
+        "source": "Municipal line",
+        "daysPerWeek": 4,
+        "durationMinutes": 50,
+        "reliability": "Irregular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D07",
+        "area": "Muskan Chowk - Sample Area 7",
+        "source": "Tanker",
+        "daysPerWeek": 1,
+        "durationMinutes": 25,
+        "reliability": "Unreliable",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D08",
+        "area": "Muskan Chowk - Sample Area 8",
+        "source": "Municipal line",
+        "daysPerWeek": 6,
+        "durationMinutes": 35,
+        "reliability": "Mostly regular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D09",
+        "area": "Muskan Chowk - Sample Area 9",
+        "source": "Shared well",
+        "daysPerWeek": 7,
+        "durationMinutes": 90,
+        "reliability": "Mostly regular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D10",
+        "area": "Muskan Chowk - Sample Area 10",
+        "source": "Municipal line",
+        "daysPerWeek": 2,
+        "durationMinutes": 30,
+        "reliability": "Unreliable",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D11",
+        "area": "Muskan Chowk - Sample Area 11",
+        "source": "Tanker",
+        "daysPerWeek": 3,
+        "durationMinutes": 40,
+        "reliability": "Irregular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D12",
+        "area": "Muskan Chowk - Sample Area 12",
+        "source": "Municipal line",
+        "daysPerWeek": 5,
+        "durationMinutes": 55,
+        "reliability": "Mostly regular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D13",
+        "area": "Muskan Chowk - Sample Area 13",
+        "source": "Private well",
+        "daysPerWeek": 7,
+        "durationMinutes": 100,
+        "reliability": "Mostly regular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D14",
+        "area": "Muskan Chowk - Sample Area 14",
+        "source": "Municipal line",
+        "daysPerWeek": 3,
+        "durationMinutes": 35,
+        "reliability": "Irregular",
+        "lastChecked": "Demo record"
+    },
+    {
+        "id": "D15",
+        "area": "Muskan Chowk - Sample Area 15",
+        "source": "Tanker",
+        "daysPerWeek": 2,
+        "durationMinutes": 20,
+        "reliability": "Unreliable",
+        "lastChecked": "Demo record"
+    }
 ]
