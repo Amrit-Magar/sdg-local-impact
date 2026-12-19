@@ -19,7 +19,10 @@ The main audience is people living in and around Muskan Chowk, along with anyone
 - A short introduction to the project.
 - An explanation of SDG 6 and why water availability matters.
 - A global drinking-water statistic with a link to the World Health Organization.
-- A records section that currently loads clearly labelled fictional demo entries from `data.json`.
+- A records section that loads clearly labelled fictional demo entries from `data.json`.
+- A search box that checks record IDs, areas, sources and reliability.
+- A water-source filter that works together with search.
+- Sorting by supply days, from fewest to most or most to fewest.
 - A responsive layout for smaller screens.
 
 ## Technology
@@ -41,8 +44,8 @@ The website can now load and display 15 fictional demo entries from `data.json` 
 
 ## Data collection files
 
-- `data.json` is the data file that will hold the collected records. It is currently empty because local research has not yet been collected.
+- `data.json` currently contains fictional demo entries for development. Replace them with genuine local records before submission.
 - `sources.md` records the origin and collection date for each real record.
 - `DATA_COLLECTION_TEMPLATE.md` is the blank field sheet for collecting the local information.
 
-No sample records have been presented as real research.
+The current demo entries are not survey findings and must not be presented as real research.
