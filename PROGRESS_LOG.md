@@ -94,3 +94,28 @@ The collection sheet and source template are preparation materials only. They do
 
 ### Data integrity note
 The 15 entries in `data.json` are invented test examples only. They must not be described as collected survey responses or submitted as real research.
+
+## Day 5 – 19 December 2026
+
+### Work completed
+- Added a search field to find records by ID, area, water source or reliability.
+- Made search case-insensitive so uppercase and lowercase text both work.
+- Added a water-source dropdown populated from the loaded JSON records.
+- Made the search and source filter work together.
+- Added sorting by supply days per week in ascending and descending order.
+- Added a message for cases where no records match the current search and filter.
+- Added accessible labels to the search, filter and sorting controls.
+- Updated the layout so the controls fit smaller screens and sit in columns on wider screens.
+- Updated the README with the new features and clarified that the data is still fictional demo material.
+
+### Work still to do
+- Add a summary calculated with `reduce` that changes with the visible records.
+- Add favourites using `localStorage`.
+- Build and validate the report/update form, including saving new records.
+- Add event delegation for card interactions.
+- Replace demo entries with at least 15 genuine local records and document their sources.
+- Test the website, accessibility and responsive layouts.
+- Publish and test the website with GitHub Pages; complete `NETWORK.md` and `AI_LOG.md`.
+
+### Data integrity note
+The records remain fictional demo examples for development only. They are not survey responses.
