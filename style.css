@@ -66,6 +66,39 @@ section a {
     font-weight: bold;
 }
 
+.record-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.control-group label {
+    font-weight: bold;
+}
+
+.control-group input,
+.control-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #8a9b90;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.control-group input:focus,
+.control-group select:focus {
+    outline: 2px solid var(--main-color);
+    outline-offset: 2px;
+}
+
 .records-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -96,6 +129,11 @@ footer {
 }
 
 @media (min-width: 700px) {
+    .record-controls {
+        grid-template-columns: 2fr 1fr 1fr;
+        align-items: end;
+    }
+
     .records-grid {
         grid-template-columns: repeat(2, 1fr);
     }
