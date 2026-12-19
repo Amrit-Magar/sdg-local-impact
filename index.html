@@ -76,6 +76,28 @@
                 used to test the website. They are not survey results
                 and must be replaced with real information before submission.
             </p>
+            <div class="record-controls">
+                <div class="control-group">
+                    <label for="record-search">Search records</label>
+                    <input type="search" id="record-search" placeholder="Search area, source or reliability">
+                </div>
+
+                <div class="control-group">
+                    <label for="source-filter">Filter by water source</label>
+                    <select id="source-filter">
+                        <option value="all">All sources</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="record-sort">Sort by supply days</label>
+                    <select id="record-sort">
+                        <option value="default">Default order</option>
+                        <option value="low-high">Fewest days first</option>
+                        <option value="high-low">Most days first</option>
+                    </select>
+                </div>
+            </div>
             <p id="records-status" role="status" aria-live="polite">
                 Loading records...
             </p>
