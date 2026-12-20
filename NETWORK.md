@@ -55,6 +55,19 @@ It also returned IPv6 addresses:
 
 DNS translates a hostname into IP address information so a browser can locate the server hosting the website.
 
+## Lighthouse audit
+
+I ran Lighthouse 13.6.0 on the live website in mobile mode using a Moto G Power emulation and Slow 4G throttling.
+
+| Category | Score |
+|---|---:|
+| Performance | 89 |
+| Accessibility | 100 |
+| Best Practices | 96 |
+| SEO | 100 |
+
+The audit reported that browser extensions and stored IndexedDB data may have affected the performance result. Lighthouse recommended rerunning the audit in an Incognito window or a Chrome profile without extensions. The performance metrics were: First Contentful Paint 1.7 s, Largest Contentful Paint 1.7 s, Total Blocking Time 400 ms, Cumulative Layout Shift 0, and Speed Index 1.7 s.
+
 ## Static versus dynamic
 
 This project is a static website. GitHub Pages serves the HTML, CSS, JavaScript and JSON files. The browser runs the JavaScript and handles filtering and localStorage. There is no server-side application or database processing form submissions. Records added through the form are stored in the visitor's own browser and are not shared with other visitors.
@@ -65,3 +78,4 @@ Add screenshots from your own browser to the project before submission:
 - Network tab showing the main page and `data.json` requests.
 - Headers tab showing the three response headers listed above.
 - The `nslookup` result in Command Prompt.
+- Lighthouse results showing all four category scores.
