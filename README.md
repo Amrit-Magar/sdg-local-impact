@@ -1,9 +1,9 @@
 # Water Supply in Muskan Chowk
 
 ## About
-A student project about household water availability in Muskan Chowk, Kapan, Kathmandu. It relates to Sustainable Development Goal 6: Clean Water and Sanitation.
+A student project about household water availability around Muskan Chowk, Radha Krishna Chowk, Milan Chowk and Tenzing Chowk, Kapan, Kathmandu. It relates to Sustainable Development Goal 6: Clean Water and Sanitation.
 
-The project considers the water source, weekly supply frequency, supply duration, reliability and household storage. Supply schedules can differ between neighbourhoods.
+The recalled survey involved 15 households: approximately 10 tenants and 5 homeowners. Water generally arrives twice weekly, with different supply days across neighbourhoods. Recalled supply duration was about two hours on one day and two and a half hours on the other. Storage recollections included bottles, jars and buckets, rooftop tanks and one underground tank.
 
 ## Website features
 - Semantic HTML page with About, SDG 6, records and update sections.
@@ -17,11 +17,11 @@ The project considers the water source, weekly supply frequency, supply duration
 - Friendly messages for missing records and form errors.
 
 ## Data status and limitations
-The records currently in `data.json` are fictional examples for development and testing. They are not survey responses and must not be presented as collected research. The twice-weekly supply pattern and household storage description were supplied as local context for the demonstration. Different neighbourhoods may receive water on different days.
+The records in `data.json` are anonymous retrospective reconstructions from the student's recollection of 15 household visits. The original notes were not recorded, so some details are aggregate findings rather than verified household-by-household answers. The source was believed to be government/municipal supply but was not confirmed. See `sources.md` for the recalled findings and limitations. Do not treat approximate durations or aggregate counts as exact individual measurements.
 
 The form saves additions only in the browser that submitted them. It does not send information to a server or update the shared `data.json` file.
 
-For a research submission, replace the demo entries with verified records and document each source and collection date in `sources.md`. Do not add invented names or contact details.
+No respondent names, phone numbers or exact home addresses are included. Unknown individual details are marked as not recalled rather than invented.
 
 ## Technology
 HTML5, CSS3 and plain JavaScript ES6+. No front-end frameworks or chart libraries.
