@@ -23,6 +23,9 @@ The main audience is people living in and around Muskan Chowk, along with anyone
 - A search box that checks record IDs, areas, sources and reliability.
 - A water-source filter that works together with search.
 - Sorting by supply days, from fewest to most or most to fewest.
+- A summary that recalculates the number of visible records and average supply figures using `reduce()`.
+- Favourite buttons on record cards; selected record IDs are saved in `localStorage` and remain after a refresh.
+- Demo records reflect the locally described twice-weekly supply pattern and household storage in jars, bottles and other containers.
 - A responsive layout for smaller screens.
 
 ## Technology
@@ -31,7 +34,7 @@ The project is being built with HTML5, CSS3 and plain JavaScript, without front-
 
 ## Project status
 
-The website can now load and display 15 fictional demo entries from `data.json` using JavaScript `fetch()`. These are for development and testing only, not survey findings. They must be replaced with at least 15 genuine local records before submission.
+The website can now load and display 15 fictional demo entries from `data.json` using JavaScript `fetch()`. These are for development and testing only, not survey findings. They must be replaced with at least 15 genuine local records before submission. The twice-weekly supply pattern and storage description were provided as local context for these demo examples, not verified household survey results.
 
 ## Source
 
