@@ -27,7 +27,7 @@ One suggestion from AI was to use made-up information for the household records,
 
 I chose the topic because water supply is an issue in my neighbourhood. I provided the details I remembered from visiting households in Muskan Chowk and the nearby areas. These included the four neighbourhoods, the approximate number of tenants and homeowners, the twice-weekly water supply, how long the supply usually lasts, how people store water and the concerns residents have raised.
 
-I also changed the no-results message in `script.js). The original message was "No records match your search. Try changing the search or filter." I changed it to "No matching households found. Try changing your search or filters." I felt the new wording was clearer and more suitable for this website. I made and committed this change myself.
+I also changed the no-results message in `script.js`. The original message was "No records match your search. Try changing the search or filter." I changed it to "No matching households found. Try changing your search or filters." I felt the new wording was clearer and more suitable for this website. I made and committed this change myself.
 
 ## Limitations
 
