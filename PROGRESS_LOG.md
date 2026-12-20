@@ -119,3 +119,26 @@ The 15 entries in `data.json` are invented test examples only. They must not be 
 
 ### Data integrity note
 The records remain fictional demo examples for development only. They are not survey responses.
+
+
+## Day 6 – 20 December 2026
+
+### Work completed
+- Added a summary panel showing the number of currently visible records and average supply days and duration.
+- Used JavaScript `reduce()` to calculate the summary values.
+- Made the summary recalculate when the search text, source filter or sort selection changes.
+- Added a favourite button to each record card.
+- Used event delegation on the records container to handle favourite clicks.
+- Saved favourite record IDs in `localStorage` so they remain selected after a page refresh.
+- Added visible focus styling for the favourite buttons.
+- Updated the fictional demo entries to reflect the locally described twice-weekly supply pattern and storage in jars, bottles and other household containers.
+- Kept the records anonymous and clearly marked as demo data; no fictional names or contact details were added.
+
+### Work still to do
+- Replace demo entries with at least 15 genuine local records and document their sources.
+- Build and validate the report/update form, including saving new records.
+- Test the website, accessibility and responsive layouts.
+- Publish and test the website with GitHub Pages; complete `NETWORK.md`, screenshots and `AI_LOG.md`.
+
+### Data integrity note
+The twice-weekly pattern and storage description were supplied as local context for the demo examples. The 15 entries remain fictional test records, not independently verified household survey responses.
