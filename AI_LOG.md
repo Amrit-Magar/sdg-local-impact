@@ -25,7 +25,7 @@ Using fictional sample entries is unhelpful for the field-research part of the a
 
 ## Student contribution
 
-The student selected the local topic, supplied the context that water is generally received twice weekly in the area and that households store water in containers, chose the project structure, and should review and edit the wording and code. The student must make at least one further code or content change independently and be ready to explain it during the viva.
+The student selected the local topic, supplied the context that water is generally received twice weekly in the area and that households store water in containers, chose the project structure, and should review and edit the wording and code. No independently written code feature has been recorded in this log yet. This assignment requirement remains incomplete unless the student makes and documents a genuine change before submission.
 
 ## Limitations
 
