@@ -1,7 +1,7 @@
 const recordsList = document.querySelector("#records-list");
 const recordsStatus = document.querySelector("#records-status");
 const searchInput = document.querySelector("#record-search");
-const sourceFilter = document.querySelector("#source-filter");
+const areaFilter = document.querySelector("#source-filter");
 const recordSort = document.querySelector("#record-sort");
 const summary = document.querySelector("#records-summary");
 const recordForm = document.querySelector("#record-form");
@@ -42,11 +42,18 @@ const updateSummary = (records) => {
     const averageDays = records.length ? (totalDays / records.length).toFixed(1) : "0";
     const averageMinutes = records.length ? (totalMinutes / records.length).toFixed(1) : "0";
 
+    const durations = records
+        .map((record) => Number(record.durationMinutes))
+        .filter((value) => !Number.isNaN(value));
+    const rangeText = durations.length
+        ? ` (range: ${Math.min(...durations)}–${Math.max(...durations)} min)`
+        : "";
+
     summary.innerHTML = `
-        <h3>Summary of visible records</h3>
+        <h3>Summary</h3>
         <p><strong>Records shown:</strong> ${records.length}</p>
-        <p><strong>Average supply:</strong> ${averageDays} days per week</p>
-        <p><strong>Approx. supply duration midpoint:</strong> ${averageMinutes} minutes (recalled range: about 120–150 minutes)</p>
+        <p><strong>Average supply:</strong> ${averageDays} days/week</p>
+        <p><strong>Average duration:</strong> ${averageMinutes} min${rangeText}</p>
     `;
 };
 
@@ -54,23 +61,32 @@ const showRecords = (records) => {
     recordsList.innerHTML = "";
 
     records.forEach((record) => {
+        const {
+            id,
+            area,
+            householdType,
+            source,
+            daysPerWeek,
+            durationMinutes,
+            reliability,
+            storage,
+            lastChecked
+        } = record;
+
         const card = document.createElement("article");
         card.className = "record-card";
-        const isFavourite = favouriteIds.includes(record.id);
+        const isFavourite = favouriteIds.includes(id);
 
         card.innerHTML = `
-            <h3>Record ${escapeHTML(record.id)}</h3>
-            <p><strong>Respondent:</strong> ${escapeHTML(record.respondent || "Not recorded")}</p>
-            <p><strong>Area:</strong> ${escapeHTML(record.area)}</p>
-            <p><strong>Household type:</strong> ${escapeHTML(record.householdType || "Not recalled individually")}</p>
-            <p><strong>Water source:</strong> ${escapeHTML(record.source)}</p>
-            <p><strong>Supply days:</strong> ${escapeHTML(record.daysPerWeek)} days per week</p>
-            <p><strong>Approx. supply duration:</strong> ${escapeHTML(record.durationMinutes)} minutes</p>
-            <p><strong>Duration note:</strong> ${escapeHTML(record.durationNote || "Not recorded")}</p>
-            <p><strong>Reliability:</strong> ${escapeHTML(record.reliability)}</p>
-            <p><strong>Storage:</strong> ${escapeHTML(record.storage || "Not recorded")}</p>
-            <p><strong>Checked:</strong> ${escapeHTML(record.lastChecked)}</p>
-            <button type="button" class="favorite-button" data-id="${escapeHTML(record.id)}" aria-pressed="${isFavourite}">
+            <h3>Record ${escapeHTML(id)}</h3>
+            <p><strong>Area:</strong> ${escapeHTML(area)}</p>
+            <p><strong>Household type:</strong> ${escapeHTML(householdType || "Group summary only")}</p>
+            <p><strong>Source:</strong> ${escapeHTML(source)}</p>
+            <p><strong>Supply:</strong> ${escapeHTML(daysPerWeek)} days/week (~${escapeHTML(durationMinutes)} min)</p>
+            <p><strong>Reliability:</strong> ${escapeHTML(reliability)}</p>
+            <p><strong>Storage:</strong> ${escapeHTML(storage || "Not recorded")}</p>
+            <p><strong>Checked:</strong> ${escapeHTML(lastChecked)}</p>
+            <button type="button" class="favorite-button" data-id="${escapeHTML(id)}" aria-pressed="${isFavourite}">
                 ${isFavourite ? "Remove from favourites" : "Add to favourites"}
             </button>
         `;
@@ -78,35 +94,35 @@ const showRecords = (records) => {
     });
 
     recordsStatus.textContent = records.length
-        ? `Showing ${records.length} of ${allRecords.length} available records.`
-        : "No matching households found. Try changing your search or filters.";
+        ? `Showing ${records.length} of ${allRecords.length} records.`
+        : "No matching households found. Try changing your search or filter.";
     updateSummary(records);
 };
 
-const setSourceOptions = (records) => {
-    const currentValue = sourceFilter.value;
-    const sources = [...new Set(records.map((record) => record.source))];
-    sourceFilter.innerHTML = '<option value="all">All sources</option>';
+const setAreaOptions = (records) => {
+    const currentValue = areaFilter.value;
+    const areas = [...new Set(records.map((record) => record.area))];
+    areaFilter.innerHTML = '<option value="all">All areas</option>';
 
-    sources.forEach((source) => {
+    areas.forEach((area) => {
         const option = document.createElement("option");
-        option.value = source;
-        option.textContent = source;
-        sourceFilter.appendChild(option);
+        option.value = area;
+        option.textContent = area;
+        areaFilter.appendChild(option);
     });
-    sourceFilter.value = sources.includes(currentValue) ? currentValue : "all";
+    areaFilter.value = areas.includes(currentValue) ? currentValue : "all";
 };
 
 const filterAndSortRecords = () => {
     const searchText = searchInput.value.toLowerCase();
-    const selectedSource = sourceFilter.value;
+    const selectedArea = areaFilter.value;
     const sortOrder = recordSort.value;
 
-    let filteredRecords = allRecords.filter((record) => {
-        const recordText = `${record.id} ${record.respondent || ""} ${record.area} ${record.householdType || ""} ${record.source} ${record.reliability} ${record.storage || ""}`.toLowerCase();
+    const filteredRecords = allRecords.filter((record) => {
+        const recordText = `${record.id} ${record.area} ${record.householdType || ""} ${record.source} ${record.reliability} ${record.storage || ""}`.toLowerCase();
         const matchesSearch = recordText.includes(searchText);
-        const matchesSource = selectedSource === "all" || record.source === selectedSource;
-        return matchesSearch && matchesSource;
+        const matchesArea = selectedArea === "all" || record.area === selectedArea;
+        return matchesSearch && matchesArea;
     });
 
     if (sortOrder === "low-high") {
@@ -123,11 +139,11 @@ const loadRecords = async () => {
         if (!response.ok) throw new Error("Could not load the data file.");
         const fileRecords = await response.json();
         allRecords = [...fileRecords, ...extraRecords];
-        setSourceOptions(allRecords);
+        setAreaOptions(allRecords);
         filterAndSortRecords();
     } catch (error) {
-        recordsStatus.textContent = "The records could not be loaded. Please refresh the page and try again.";
-        summary.textContent = "The summary is unavailable because the records did not load.";
+        recordsStatus.textContent = "Could not load records. Please refresh and try again.";
+        summary.textContent = "Summary unavailable.";
         console.error(error);
     }
 };
@@ -189,7 +205,7 @@ recordForm.addEventListener("submit", (event) => {
         durationMinutes: Number(duration.value),
         reliability: reliability.value,
         storage: storage.value.trim() || "Not recorded",
-        lastChecked: "Added by website visitor"
+        lastChecked: "Added on this device"
     };
 
     extraRecords.push(newRecord);
@@ -197,19 +213,19 @@ recordForm.addEventListener("submit", (event) => {
         localStorage.setItem("waterExtraRecords", JSON.stringify(extraRecords));
     } catch (error) {
         extraRecords.pop();
-        formStatus.textContent = "This browser could not save the update. Check your storage settings.";
+        formStatus.textContent = "Could not save the update in this browser.";
         return;
     }
 
     allRecords.push(newRecord);
-    setSourceOptions(allRecords);
+    setAreaOptions(allRecords);
     recordForm.reset();
     formStatus.textContent = "Update saved on this device.";
     filterAndSortRecords();
 });
 
 searchInput.addEventListener("input", filterAndSortRecords);
-sourceFilter.addEventListener("change", filterAndSortRecords);
+areaFilter.addEventListener("change", filterAndSortRecords);
 recordSort.addEventListener("change", filterAndSortRecords);
 
 loadSavedData();

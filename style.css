@@ -41,10 +41,11 @@ section {
     border-radius: 8px;
 }
 section a { color: var(--main-color); }
-.demo-warning {
-    background-color: #fff3cd;
+.data-note, .demo-warning {
+    background-color: #fff8e1;
     border-left: 4px solid #9a6b00;
-    padding: 12px;
+    padding: 12px 14px;
+    border-radius: 4px;
 }
 #records-status { font-weight: bold; }
 .record-controls, .form-grid {
@@ -81,7 +82,7 @@ section a { color: var(--main-color); }
     padding: 16px;
 }
 .record-card h3 { color: var(--main-color); margin-top: 0; }
-.record-card p { margin: 8px 0; }
+.record-card p { margin: 6px 0; }
 button {
     margin-top: 10px;
     padding: 9px 12px;
