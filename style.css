@@ -99,6 +99,44 @@ section a {
     outline-offset: 2px;
 }
 
+.records-summary {
+    background-color: var(--light-color);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 14px;
+    margin: 18px 0;
+}
+
+.records-summary h3 {
+    margin-top: 0;
+    color: var(--main-color);
+}
+
+.records-summary p {
+    margin: 6px 0;
+}
+
+.favorite-button {
+    margin-top: 10px;
+    padding: 9px 12px;
+    border: 1px solid var(--main-color);
+    border-radius: 5px;
+    background-color: white;
+    color: var(--main-color);
+    font: inherit;
+    cursor: pointer;
+}
+
+.favorite-button:hover,
+.favorite-button:focus {
+    background-color: var(--light-color);
+}
+
+.favorite-button:focus {
+    outline: 2px solid var(--main-color);
+    outline-offset: 2px;
+}
+
 .records-grid {
     display: grid;
     grid-template-columns: 1fr;
