@@ -31,6 +31,11 @@ const saveFavourites = () => {
     }
 };
 
+const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => {
+    const replacements = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+    return replacements[character];
+});
+
 const updateSummary = (records) => {
     const totalDays = records.reduce((total, record) => total + Number(record.daysPerWeek), 0);
     const totalMinutes = records.reduce((total, record) => total + Number(record.durationMinutes), 0);
@@ -54,15 +59,16 @@ const showRecords = (records) => {
         const isFavourite = favouriteIds.includes(record.id);
 
         card.innerHTML = `
-            <h3>Record ${record.id}</h3>
-            <p><strong>Area:</strong> ${record.area}</p>
-            <p><strong>Water source:</strong> ${record.source}</p>
-            <p><strong>Supply days:</strong> ${record.daysPerWeek} days per week</p>
-            <p><strong>Supply duration:</strong> ${record.durationMinutes} minutes</p>
-            <p><strong>Reliability:</strong> ${record.reliability}</p>
-            <p><strong>Storage:</strong> ${record.storage || "Not recorded"}</p>
-            <p><strong>Checked:</strong> ${record.lastChecked}</p>
-            <button type="button" class="favorite-button" data-id="${record.id}" aria-pressed="${isFavourite}">
+            <h3>Record ${escapeHTML(record.id)}</h3>
+            <p><strong>Respondent:</strong> ${escapeHTML(record.respondent || "Not recorded")}</p>
+            <p><strong>Area:</strong> ${escapeHTML(record.area)}</p>
+            <p><strong>Water source:</strong> ${escapeHTML(record.source)}</p>
+            <p><strong>Supply days:</strong> ${escapeHTML(record.daysPerWeek)} days per week</p>
+            <p><strong>Supply duration:</strong> ${escapeHTML(record.durationMinutes)} minutes</p>
+            <p><strong>Reliability:</strong> ${escapeHTML(record.reliability)}</p>
+            <p><strong>Storage:</strong> ${escapeHTML(record.storage || "Not recorded")}</p>
+            <p><strong>Checked:</strong> ${escapeHTML(record.lastChecked)}</p>
+            <button type="button" class="favorite-button" data-id="${escapeHTML(record.id)}" aria-pressed="${isFavourite}">
                 ${isFavourite ? "Remove from favourites" : "Add to favourites"}
             </button>
         `;
@@ -95,7 +101,7 @@ const filterAndSortRecords = () => {
     const sortOrder = recordSort.value;
 
     let filteredRecords = allRecords.filter((record) => {
-        const recordText = `${record.id} ${record.area} ${record.source} ${record.reliability} ${record.storage || ""}`.toLowerCase();
+        const recordText = `${record.id} ${record.respondent || ""} ${record.area} ${record.source} ${record.reliability} ${record.storage || ""}`.toLowerCase();
         const matchesSearch = recordText.includes(searchText);
         const matchesSource = selectedSource === "all" || record.source === selectedSource;
         return matchesSearch && matchesSource;
