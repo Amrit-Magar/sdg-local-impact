@@ -1,6 +1,6 @@
 # Local Water-Supply Data Collection Sheet
 
-Use this sheet while visiting local supply points or speaking with residents in Muskan Chowk. Collect at least 15 genuine records. One record should represent one clearly identified supply point or household response. Avoid collecting duplicate entries for the same source unless there is a clear reason.
+Use this sheet when visiting households or speaking with residents in Muskan Chowk, Radha Krishna Chowk, Milan Chowk and Tenzing Chowk. This is a blank template for recording genuine information; it is not itself survey data.
 
 Do not collect names, phone numbers or exact home addresses. Use anonymous IDs such as R01, R02 and R03.
 
@@ -9,7 +9,7 @@ Do not collect names, phone numbers or exact home addresses. Use anonymous IDs s
 | Field | What to write |
 |---|---|
 | Record ID | Anonymous ID, such as R01 |
-| General area | Tole or general part of Muskan Chowk; no house number |
+| General area | Muskan Chowk, Radha Krishna Chowk, Milan Chowk or Tenzing Chowk; no house number |
 | Water source | For example, municipal line, tanker, well or other (write what the respondent reports) |
 | Supply days per week | Number from 0 to 7 |
 | Supply duration (minutes) | Approximate minutes per supply; record the respondent's estimate |
