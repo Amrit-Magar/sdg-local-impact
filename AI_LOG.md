@@ -21,7 +21,7 @@ AI assistance was used during planning, coding, debugging and documentation. The
 
 ## Example of an unhelpful AI suggestion
 
-An early suggestion was to use fictional sample entries as if they were completed local survey responses. That would misrepresent the research. The issue was identified by comparing the suggestion with the assignment requirement to collect genuine local records. The records are therefore labelled as demo data and are not claimed as field findings.
+Using fictional sample entries is unhelpful for the field-research part of the assignment because they cannot count as genuine household responses. This limitation was identified by checking the assignment requirement for 15 real local records. The entries are therefore labelled as demo data and are not claimed as field findings.
 
 ## Student contribution
 
