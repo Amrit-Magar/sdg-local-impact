@@ -21,11 +21,11 @@ AI assistance was used during planning, coding, debugging and documentation. The
 
 ## Example of an unhelpful AI suggestion
 
-Using fictional sample entries is unhelpful for the field-research part of the assignment because they cannot count as genuine household responses. This limitation was identified by checking the assignment requirement for 15 real local records. The entries are therefore labelled as demo data and are not claimed as field findings.
+An earlier draft used invented sample durations, sources and reliability values. That was not suitable for the field-research requirement. The student later explained that 15 households had actually been visited but the notes were not recorded. The invented entries were replaced with anonymous retrospective reconstructions based only on details the student recalled. Unknown household-level details are marked as not recalled; aggregate findings are explained in `sources.md`.
 
 ## Student contribution
 
-The student selected the local topic, supplied the context that water is generally received twice weekly in the area and that households store water in containers, chose the project structure, and should review and edit the wording and code. No independently written code feature has been recorded in this log yet. This assignment requirement remains incomplete unless the student makes and documents a genuine change before submission.
+The student selected the local topic and supplied the recalled findings: four neighbourhoods, a 10/5 tenant-homeowner split, twice-weekly supply on different days, approximate supply durations, household storage patterns and resident concerns. The student should review and edit the wording and code. No independently written code feature has been recorded in this log yet. This assignment requirement remains incomplete unless the student makes and documents a genuine change before submission.
 
 ## Limitations
 
