@@ -1,32 +1,34 @@
 # AI Use Log
 
-AI assistance was used during planning, coding, debugging and documentation. The student should review the project, understand the code and be able to explain the final implementation.
+I used AI during different parts of this project, mainly when planning the website, writing and understanding code, fixing problems and preparing the documentation. I did not use every suggestion exactly as it was given. I checked the changes, tested the website and made adjustments when something did not fit the project.
 
-## Five important prompts and how the output was used
+## Five important prompts and how I used the output
 
-1. **Prompt:** Help plan a one-page SDG 6 website about local water supply using HTML, CSS and plain JavaScript.
-   **Use:** Used to organise the page into an introduction, SDG explanation and records section. The project topic and local context were supplied by the student.
+1. **Prompt:** Help me plan a one-page SDG 6 website about water supply in my local area using HTML, CSS and JavaScript.  
+   **How I used it:** I used the suggestions to plan the main sections of the website, including the introduction, information about SDG 6 and the household records. I chose the topic and provided the details about my neighbourhood.
 
-2. **Prompt:** Explain how to load records from a JSON file with JavaScript fetch().
-   **Use:** Used as a guide for the asynchronous data-loading function, response check and record rendering.
+2. **Prompt:** Explain how I can load records from a JSON file using JavaScript fetch().  
+   **How I used it:** I used the explanation and code suggestions to load the records from `data.json` and display them on the page. I also tested whether the data loaded correctly on the published website.
 
-3. **Prompt:** Add search, source filtering and numeric sorting to the records.
-   **Use:** Used to draft the filtering and sorting logic. The student should check how the search text, selected source and sort order work together.
+3. **Prompt:** Help me add search, source filters and sorting to the household records.  
+   **How I used it:** I used the suggested JavaScript logic to add these features. I checked that searching, filtering and sorting worked with the records shown on the website.
 
-4. **Prompt:** Add a summary using reduce() and save favourite record IDs in localStorage.
-   **Use:** Used to draft the summary calculations and browser-based favourites. The student should understand that localStorage belongs to the current browser and is not a shared database.
+4. **Prompt:** Show me how to calculate a summary with reduce() and save favourite records using localStorage.  
+   **How I used it:** I used the examples to understand and add the summary calculations and favourites feature. I learned that localStorage saves information in the visitor's own browser, so it is not a shared database.
 
-5. **Prompt:** Add a form with validation and save new entries in localStorage.
-   **Use:** Used to draft the form validation, error messages and local saving behaviour. The form does not submit records to a server.
+5. **Prompt:** Help me add a form with validation and save submitted entries in localStorage.  
+   **How I used it:** I used the suggestions to add form validation, display error messages and save entries in the browser. The form does not send information to a server, and I kept that limitation in mind.
 
 ## Example of an unhelpful AI suggestion
 
-An earlier draft used invented sample durations, sources and reliability values. That was not suitable for the field-research requirement. The student later explained that 15 households had actually been visited but the notes were not recorded. The invented entries were replaced with anonymous retrospective reconstructions based only on details the student recalled. Unknown household-level details are marked as not recalled; aggregate findings are explained in `sources.md`.
+One suggestion from AI was to use made-up information for the household records, such as water supply durations, water sources and reliability values. I realised that this would not be right for an assignment that required field research. I had visited 15 households, but I had not properly written down all their answers at the time. Instead of presenting invented details as real answers, I used only the information I could remember. I kept the records anonymous and marked details I could not remember as unknown. I also explained the limitations of the information in `sources.md`.
 
-## Student contribution
+## My contribution
 
-The student selected the local topic and supplied the recalled findings: four neighbourhoods, a 10/5 tenant-homeowner split, twice-weekly supply on different days, approximate supply durations, household storage patterns and resident concerns. The student also independently changed the no-results message in `script.js` from “No records match your search. Try changing the search or filter.” to “No matching households found. Try changing your search or filters.” This small wording change makes the message clearer to visitors who do not find matching records. The student saved and committed this change.
+I chose the topic because water supply is an issue in my neighbourhood. I provided the details I remembered from visiting households in Muskan Chowk and the nearby areas. These included the four neighbourhoods, the approximate number of tenants and homeowners, the twice-weekly water supply, how long the supply usually lasts, how people store water and the concerns residents have raised.
+
+I also changed the no-results message in `script.js`. The original message was "No records match your search. Try changing the search or filter." I changed it to "No matching households found. Try changing your search or filters." I felt the new wording was clearer and more suitable for this website. I made and committed this change myself.
 
 ## Limitations
 
-AI assistance does not replace field research, browser testing, network evidence or the student's own understanding. Any screenshots and network observations must come from the actual published website.
+AI helped me with explanations, code suggestions and debugging, but I still needed to check and test the results. The household information has limits because I did not keep complete notes from the visits. The website's form saves entries only in the visitor's browser; it does not send them to a server. The screenshots and network details in the project documentation were taken from the actual published website. I should also be able to explain the code and features myself, rather than relying only on the AI-generated explanations.

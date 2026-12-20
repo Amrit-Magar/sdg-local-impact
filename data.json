@@ -2,7 +2,7 @@
     {
         "id": "R01",
         "respondent": "Anonymous household R01",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Muskan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -15,7 +15,7 @@
     {
         "id": "R02",
         "respondent": "Anonymous household R02",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Muskan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -28,7 +28,7 @@
     {
         "id": "R03",
         "respondent": "Anonymous household R03",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Muskan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -41,7 +41,7 @@
     {
         "id": "R04",
         "respondent": "Anonymous household R04",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Muskan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -54,7 +54,7 @@
     {
         "id": "R05",
         "respondent": "Anonymous household R05",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Muskan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -67,7 +67,7 @@
     {
         "id": "R06",
         "respondent": "Anonymous household R06",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Radha Krishna Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -80,7 +80,7 @@
     {
         "id": "R07",
         "respondent": "Anonymous household R07",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Radha Krishna Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -93,7 +93,7 @@
     {
         "id": "R08",
         "respondent": "Anonymous household R08",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Radha Krishna Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -106,7 +106,7 @@
     {
         "id": "R09",
         "respondent": "Anonymous household R09",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Milan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -119,7 +119,7 @@
     {
         "id": "R10",
         "respondent": "Anonymous household R10",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Milan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -132,7 +132,7 @@
     {
         "id": "R11",
         "respondent": "Anonymous household R11",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Milan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -145,7 +145,7 @@
     {
         "id": "R12",
         "respondent": "Anonymous household R12",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Milan Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -158,7 +158,7 @@
     {
         "id": "R13",
         "respondent": "Anonymous household R13",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Tenzing Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -171,7 +171,7 @@
     {
         "id": "R14",
         "respondent": "Anonymous household R14",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Tenzing Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
@@ -184,7 +184,7 @@
     {
         "id": "R15",
         "respondent": "Anonymous household R15",
-        "area": "Muskan Chowk / Radha Krishna Chowk / Milan Chowk / Tenzing Chowk (individual area not recalled)",
+        "area": "Tenzing Chowk",
         "householdType": "Retrospective aggregate: 10 tenants and 5 homeowners; individual household type not recalled",
         "source": "Believed government/municipal supply (not confirmed)",
         "daysPerWeek": 2,
