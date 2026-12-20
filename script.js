@@ -79,7 +79,7 @@ const showRecords = (records) => {
 
     recordsStatus.textContent = records.length
         ? `Showing ${records.length} of ${allRecords.length} available records.`
-        : "No records match your search. Try changing the search or filter.";
+        : "No matching households found. Try changing your search or filters.";
     updateSummary(records);
 };
 
