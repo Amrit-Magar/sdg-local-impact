@@ -15,6 +15,10 @@ I inspected the live website using Chrome Developer Tools (Network tab).
 | Main page (`sdg-local-impact/`) | GET | 304 Not Modified | The browser had a cached copy. The server confirmed that the resource had not changed, so the cached copy could be reused. |
 | `data.json` | GET | 200 OK | The JSON file was successfully returned. |
 
+### Network requests screenshot
+
+![Network requests](network-requests.png)
+
 ## Response headers
 
 The following response headers were observed on the `data.json` request:
@@ -22,6 +26,10 @@ The following response headers were observed on the `data.json` request:
 1. **Cache-Control: `max-age=600`** — The response can be cached for up to 600 seconds (10 minutes).
 2. **Content-Type: `application/json; charset=utf-8`** — The response is JSON data encoded using UTF-8.
 3. **Content-Encoding: `gzip`** — The response is compressed with gzip to reduce the amount of data transferred.
+
+### Response headers screenshot
+
+![Response headers](response-headers.png)
 
 ## Second load and caching
 
@@ -55,6 +63,10 @@ It also returned IPv6 addresses:
 
 DNS translates a hostname into IP address information so a browser can locate the server hosting the website.
 
+### DNS lookup screenshot
+
+![DNS lookup](dns-lookup.png)
+
 ## Lighthouse audit
 
 I ran Lighthouse 13.6.0 on the live website in mobile mode using a Moto G Power emulation and Slow 4G throttling.
@@ -68,14 +80,10 @@ I ran Lighthouse 13.6.0 on the live website in mobile mode using a Moto G Power 
 
 The audit reported that browser extensions and stored IndexedDB data may have affected the performance result. Lighthouse recommended rerunning the audit in an Incognito window or a Chrome profile without extensions. The performance metrics were: First Contentful Paint 1.7 s, Largest Contentful Paint 1.7 s, Total Blocking Time 400 ms, Cumulative Layout Shift 0, and Speed Index 1.7 s.
 
+### Lighthouse screenshot
+
+![Lighthouse audit](lighthouse.png)
+
 ## Static versus dynamic
 
 This project is a static website. GitHub Pages serves the HTML, CSS, JavaScript and JSON files. The browser runs the JavaScript and handles filtering and localStorage. There is no server-side application or database processing form submissions. Records added through the form are stored in the visitor's own browser and are not shared with other visitors.
-
-## Evidence screenshots
-
-Add screenshots from your own browser to the project before submission:
-- Network tab showing the main page and `data.json` requests.
-- Headers tab showing the three response headers listed above.
-- The `nslookup` result in Command Prompt.
-- Lighthouse results showing all four category scores.
