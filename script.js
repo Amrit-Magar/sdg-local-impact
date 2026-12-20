@@ -46,7 +46,7 @@ const updateSummary = (records) => {
         <h3>Summary of visible records</h3>
         <p><strong>Records shown:</strong> ${records.length}</p>
         <p><strong>Average supply:</strong> ${averageDays} days per week</p>
-        <p><strong>Average supply duration:</strong> ${averageMinutes} minutes</p>
+        <p><strong>Approx. supply duration midpoint:</strong> ${averageMinutes} minutes (recalled range: about 120–150 minutes)</p>
     `;
 };
 
@@ -62,9 +62,11 @@ const showRecords = (records) => {
             <h3>Record ${escapeHTML(record.id)}</h3>
             <p><strong>Respondent:</strong> ${escapeHTML(record.respondent || "Not recorded")}</p>
             <p><strong>Area:</strong> ${escapeHTML(record.area)}</p>
+            <p><strong>Household type:</strong> ${escapeHTML(record.householdType || "Not recalled individually")}</p>
             <p><strong>Water source:</strong> ${escapeHTML(record.source)}</p>
             <p><strong>Supply days:</strong> ${escapeHTML(record.daysPerWeek)} days per week</p>
-            <p><strong>Supply duration:</strong> ${escapeHTML(record.durationMinutes)} minutes</p>
+            <p><strong>Approx. supply duration:</strong> ${escapeHTML(record.durationMinutes)} minutes</p>
+            <p><strong>Duration note:</strong> ${escapeHTML(record.durationNote || "Not recorded")}</p>
             <p><strong>Reliability:</strong> ${escapeHTML(record.reliability)}</p>
             <p><strong>Storage:</strong> ${escapeHTML(record.storage || "Not recorded")}</p>
             <p><strong>Checked:</strong> ${escapeHTML(record.lastChecked)}</p>
@@ -101,7 +103,7 @@ const filterAndSortRecords = () => {
     const sortOrder = recordSort.value;
 
     let filteredRecords = allRecords.filter((record) => {
-        const recordText = `${record.id} ${record.respondent || ""} ${record.area} ${record.source} ${record.reliability} ${record.storage || ""}`.toLowerCase();
+        const recordText = `${record.id} ${record.respondent || ""} ${record.area} ${record.householdType || ""} ${record.source} ${record.reliability} ${record.storage || ""}`.toLowerCase();
         const matchesSearch = recordText.includes(searchText);
         const matchesSource = selectedSource === "all" || record.source === selectedSource;
         return matchesSearch && matchesSource;
