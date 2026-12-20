@@ -155,3 +155,16 @@ The twice-weekly pattern and storage description were supplied as local context 
 - The current JSON entries are fictional test data, not 15 genuine household records.
 - The AI log and network report must be reviewed and completed with actual student actions and observations.
 - GitHub Pages deployment, browser testing, Lighthouse results and network screenshots must be verified before submission.
+
+
+## Retrospective survey reconstruction – 20 December 2026
+
+### Work completed
+- Reconstructed the 15 anonymous household entries from the student's recollection of visits around Muskan Chowk, Radha Krishna Chowk, Milan Chowk and Tenzing Chowk.
+- Recorded the recalled overall split of approximately 10 tenants and 5 homeowners.
+- Recorded twice-weekly water supply with different days by neighbourhood and approximate durations of 120 and 150 minutes.
+- Documented recalled storage counts and resident concerns, while marking unknown household-level details as not recalled.
+- Replaced the earlier fictional demo values and updated `data.json`, `sources.md`, `index.html`, `README.md`, `AI_LOG.md` and the record display.
+
+### Data limitation
+The original notes were not recorded. The dataset is a retrospective reconstruction, not a set of verbatim household answers. Aggregate findings are not assigned to specific households where the student could not recall the individual details. The source is believed to be government/municipal supply but remains unconfirmed.
