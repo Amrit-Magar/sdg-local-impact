@@ -25,7 +25,7 @@ An earlier draft used invented sample durations, sources and reliability values.
 
 ## Student contribution
 
-The student selected the local topic and supplied the recalled findings: four neighbourhoods, a 10/5 tenant-homeowner split, twice-weekly supply on different days, approximate supply durations, household storage patterns and resident concerns. The student should review and edit the wording and code. No independently written code feature has been recorded in this log yet. This assignment requirement remains incomplete unless the student makes and documents a genuine change before submission.
+The student selected the local topic and supplied the recalled findings: four neighbourhoods, a 10/5 tenant-homeowner split, twice-weekly supply on different days, approximate supply durations, household storage patterns and resident concerns. The student also independently changed the no-results message in `script.js` from “No records match your search. Try changing the search or filter.” to “No matching households found. Try changing your search or filters.” This small wording change makes the message clearer to visitors who do not find matching records. The student saved and committed this change.
 
 ## Limitations
 
