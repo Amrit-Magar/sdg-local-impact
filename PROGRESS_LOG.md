@@ -142,3 +142,16 @@ The records remain fictional demo examples for development only. They are not su
 
 ### Data integrity note
 The twice-weekly pattern and storage description were supplied as local context for the demo examples. The 15 entries remain fictional test records, not independently verified household survey responses.
+
+## Final submission work – 20 December 2026
+
+### Work completed
+- Added a local update form with required fields, number limits and inline validation messages.
+- Added browser-side saving for new form entries using localStorage.
+- Added page metadata, a navigation label and clearer descriptions of the local context.
+- Prepared the AI use log and network report template.
+
+### Remaining evidence and research
+- The current JSON entries are fictional test data, not 15 genuine household records.
+- The AI log and network report must be reviewed and completed with actual student actions and observations.
+- GitHub Pages deployment, browser testing, Lighthouse results and network screenshots must be verified before submission.
