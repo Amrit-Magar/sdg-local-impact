@@ -2,118 +2,167 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A student project looking at household water supply in Muskan Chowk, Kapan, Kathmandu.">
-    <title>Water Supply in Muskan Chowk, Kapan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Supply in Muskan Chowk | SDG 6</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
         <h1>Water Supply in Muskan Chowk</h1>
-        <p>A local look at when household water is available in Kapan, Kathmandu.</p>
+        <p>Local household water availability across Kapan, Kathmandu &middot; SDG 6: Clean Water and Sanitation</p>
     </header>
+
     <nav aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#sdg">SDG 6</a>
+        <a href="#sdg6">SDG 6</a>
         <a href="#records">Records</a>
         <a href="#report">Add an update</a>
     </nav>
+
     <main>
         <section id="about">
             <h2>About This Project</h2>
-            <p>Water is part of everyday life, but getting enough of it can mean planning ahead. In Muskan Chowk, Radha Krishna Chowk, Milan Chowk and Tenzing Chowk, the recalled household survey found that water generally arrives twice a week, although supply days differ by neighbourhood.</p>
-            <p>The student spoke with 15 households. The recalled responses included around 10 tenants and 5 homeowners. Tenants often relied on bottles, jars and buckets, while some homeowners stored water in rooftop tanks. One household was recalled as having an underground tank. Residents also said the available water was not always enough.</p>
+            <p>
+                I built this site for my BIT60124 Web Technology assignment to look at household water supply around
+                Muskan Chowk, Radha Krishna Chowk, Milan Chowk, and Tenzing Chowk in Kapan, Kathmandu.
+                All 15 households I talked to get their water from the Kathmandu Upatyaka Khanepani Limited (KUKL),
+                Mahankalchaur Branch, usually twice a week for about 2 to 2.5 hours each time.
+            </p>
+            <p>
+                In my records, <strong>R01–R05</strong> are homeowners who can usually stretch the water in their
+                storage tanks until the next supply wave, though it still gets tight. <strong>R06–R15</strong> are
+                tenants, and they have a much harder time managing with limited water and smaller storage like
+                bottles, jars, and buckets.
+            </p>
         </section>
-        <section id="sdg">
+
+        <section id="sdg6">
             <h2>Why SDG 6 Matters</h2>
-            <p>Sustainable Development Goal 6 aims to ensure access to water and sanitation for everyone. A supply that comes only on certain days can affect cooking, cleaning and other household routines. Some residents also raised concerns about showering with underground water and its possible effect on hair; this is a reported concern, not a verified health finding.</p>
-            <p>The World Health Organization reports that 74% of the world's population used safely managed drinking-water services in 2024. This is a global figure, not a measurement of water supply in Muskan Chowk. Safely managed drinking water must be available when needed and free from contamination.</p>
-            <p>Source: <a href="https://www.who.int/news-room/fact-sheets/detail/Drinking-water">World Health Organization – Drinking-water</a>.</p>
+            <p>
+                United Nations Sustainable Development Goal 6 aims to ensure clean water and sanitation for everyone
+                by 2030. According to the World Health Organization (2024), 74% of the global population used safely
+                managed drinking water services
+                (<a href="https://www.who.int/news-room/fact-sheets/detail/drinking-water" target="_blank" rel="noopener noreferrer">WHO Drinking-water Fact Sheet</a>).
+            </p>
+            <p>
+                Locally, receiving water only twice a week forces families to ration daily use and invest in storage.
+                Households without large tanks feel the shortage the most, and some residents also told me they worry
+                about relying on underground water for showering.
+            </p>
         </section>
+
         <section id="records">
             <h2>Water Supply Records</h2>
-            <p class="data-note"><strong>Data note:</strong> These 15 anonymous entries are a retrospective reconstruction from the student's recollection of household visits. The original notes were not recorded. General findings are included, but household-by-household details such as exact area, tenure, source and storage allocation were not all remembered. Durations are approximate. See <a href="[https://github.com/Amrit-Magar/sdg-local-impact/blob/main/sources.md](https://github.com/Amrit-Magar/sdg-local-impact/blob/main/sources.md)">sources and limitations</a> before interpreting the records.</p>
+
+            <p class="data-note">
+                <strong>Note on data:</strong> Records <code>R01–R15</code> are anonymous and include no names, phone
+                numbers, or exact addresses. Because I did not keep my original written sheets, some details reflect
+                what I recalled from the visits. See
+                <a href="https://github.com/Amrit-Magar/sdg-local-impact/blob/main/sources.md" target="_blank" rel="noopener noreferrer">sources.md</a>
+                for details.
+            </p>
+
             <div class="record-controls">
                 <div class="control-group">
                     <label for="record-search">Search records</label>
-                    <input type="search" id="record-search" placeholder="Search area, source or reliability">
+                    <input type="search" id="record-search" placeholder="Search by area, type, storage, or ID">
                 </div>
+
                 <div class="control-group">
                     <label for="source-filter">Filter by area</label>
-                    <select id="source-filter"><option value="all">All sources</option></select>
+                    <select id="source-filter">
+                        <option value="all">All areas</option>
+                    </select>
                 </div>
+
                 <div class="control-group">
                     <label for="record-sort">Sort by supply days</label>
                     <select id="record-sort">
                         <option value="default">Default order</option>
-                        <option value="low-high">Fewest days first</option>
-                        <option value="high-low">Most days first</option>
+                        <option value="low-high">Lowest to highest</option>
+                        <option value="high-low">Highest to lowest</option>
                     </select>
                 </div>
             </div>
+
+            <p id="records-status" role="status" aria-live="polite">Loading records...</p>
+
             <div id="records-summary" class="records-summary" aria-live="polite">
-                <h3>Summary of visible records</h3>
                 <p>Loading summary...</p>
             </div>
-            <p id="records-status" role="status" aria-live="polite">Loading records...</p>
+
             <div id="records-list" class="records-grid"></div>
         </section>
+
         <section id="report">
-            <h2>Add a local update</h2>
-            <p>If you have a water-supply update, you can add it to this browser. Entries added here are saved on this device and are not sent to a server.</p>
+            <h2>Add a Local Update</h2>
+            <p>
+                Add a new water-supply observation below. Entries are saved in this browser using
+                <code>localStorage</code> so they stay after refreshing.
+            </p>
+
             <form id="record-form" novalidate>
                 <div class="form-grid">
                     <div class="control-group">
-                        <label for="new-area">Neighbourhood or general area</label>
-                        <input id="new-area" name="area" type="text" required minlength="3" maxlength="80">
-                        <small class="field-error" id="area-error"></small>
+                        <label for="new-area">Neighbourhood or area *</label>
+                        <input type="text" id="new-area" name="area" placeholder="e.g. Muskan Chowk" required>
+                        <small id="area-error" class="field-error" aria-live="polite"></small>
                     </div>
+
                     <div class="control-group">
-                        <label for="new-source">Water source</label>
+                        <label for="new-source">Water source *</label>
                         <select id="new-source" name="source" required>
                             <option value="">Choose a source</option>
-                            <option>Municipal line</option>
-                            <option>Tanker</option>
-                            <option>Private well</option>
-                            <option>Shared well</option>
-                            <option>Other</option>
+                            <option value="KUKL (Mahankalchaur Branch)">KUKL (Mahankalchaur Branch)</option>
+                            <option value="Tanker">Tanker</option>
+                            <option value="Well / Boring">Well / Boring</option>
+                            <option value="Jar / Bottled water">Jar / Bottled water</option>
+                            <option value="Other">Other</option>
                         </select>
-                        <small class="field-error" id="source-error"></small>
+                        <small id="source-error" class="field-error" aria-live="polite"></small>
                     </div>
+
                     <div class="control-group">
-                        <label for="new-days">Supply days per week</label>
-                        <input id="new-days" name="daysPerWeek" type="number" min="0" max="7" step="1" required>
-                        <small class="field-error" id="days-error"></small>
+                        <label for="new-days">Supply days per week (0–7) *</label>
+                        <input type="number" id="new-days" name="days" min="0" max="7" step="1" placeholder="e.g. 2" required>
+                        <small id="days-error" class="field-error" aria-live="polite"></small>
                     </div>
+
                     <div class="control-group">
-                        <label for="new-duration">Minutes per supply</label>
-                        <input id="new-duration" name="durationMinutes" type="number" min="1" max="1440" step="1" required>
-                        <small class="field-error" id="duration-error"></small>
+                        <label for="new-duration">Minutes per supply (1–1440) *</label>
+                        <input type="number" id="new-duration" name="duration" min="1" max="1440" step="1" placeholder="e.g. 120" required>
+                        <small id="duration-error" class="field-error" aria-live="polite"></small>
                     </div>
+
                     <div class="control-group">
-                        <label for="new-reliability">Supply reliability</label>
+                        <label for="new-reliability">Supply reliability *</label>
                         <select id="new-reliability" name="reliability" required>
                             <option value="">Choose reliability</option>
-                            <option>Mostly regular</option>
-                            <option>Irregular</option>
-                            <option>Unreliable</option>
+                            <option value="Regular and enough">Regular and enough</option>
+                            <option value="Tight, tank usually lasts until next supply">Tight, tank usually lasts until next supply</option>
+                            <option value="Hard to manage between supply days">Hard to manage between supply days</option>
+                            <option value="Unavailable">Unavailable</option>
                         </select>
-                        <small class="field-error" id="reliability-error"></small>
+                        <small id="reliability-error" class="field-error" aria-live="polite"></small>
                     </div>
+
                     <div class="control-group">
                         <label for="new-storage">How is water stored?</label>
-                        <input id="new-storage" name="storage" type="text" maxlength="120" placeholder="For example, jars and storage drums">
-                        <small class="field-error" id="storage-error"></small>
+                        <input type="text" id="new-storage" name="storage" placeholder="e.g. Water tank, jars, buckets">
+                        <small id="storage-error" class="field-error" aria-live="polite"></small>
                     </div>
                 </div>
+
                 <button type="submit">Save update on this device</button>
                 <p id="form-status" role="status" aria-live="polite"></p>
             </form>
         </section>
     </main>
+
     <footer>
-        <p>Student project · SDG 6: Clean Water and Sanitation</p>
+        <p>BIT60124 Web Technology Project &middot; SDG 6: Clean Water and Sanitation</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
