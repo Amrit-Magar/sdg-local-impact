@@ -1,94 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Water Supply in Muskan Chowk</title>
+    <meta name="description" content="A student project looking at household water supply in Muskan Chowk, Kapan, Kathmandu.">
+    <title>Water Supply in Muskan Chowk, Kapan</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-
 <body>
-
     <header>
         <h1>Water Supply in Muskan Chowk</h1>
-        <p>
-            A small local study of water supply availability
-            and reliability in Muskan Chowk, Kapan, Kathmandu.
-        </p>
+        <p>A local look at when household water is available in Kapan, Kathmandu.</p>
     </header>
-
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#sdg">SDG 6</a>
         <a href="#records">Records</a>
+        <a href="#report">Add an update</a>
     </nav>
-
     <main>
         <section id="about">
             <h2>About This Project</h2>
-            <p>
-                Water is needed every day for drinking, cooking,
-                cleaning and other household activities. This project
-                looks at how regularly water is supplied in Muskan
-                Chowk and how reliable that supply is for local people.
-            </p>
-            <p>
-                I will collect information about the water sources
-                people use, how many days water is available each week,
-                how long the supply lasts and how reliable it is.
-                The records will be added after the information has
-                been collected and checked.
-            </p>
+            <p>Water is part of everyday life, but getting enough of it can mean planning ahead. In Muskan Chowk, households often have to store water for the days when the supply is off.</p>
+            <p>This project looks at the sources people use, the days water arrives, how long it runs and how households manage the gaps. The local schedule can differ between neighbourhoods, so the day and time of supply matter as much as the weekly total.</p>
         </section>
-
         <section id="sdg">
             <h2>Why SDG 6 Matters</h2>
-            <p>
-                Sustainable Development Goal 6 is about making sure
-                everyone can access clean water and sanitation.
-                Having water available is not only about having a
-                source nearby. It also needs to be safe and available
-                when people need it.
-            </p>
-            <p>
-                According to the World Health Organization, 74% of
-                the world's population used safely managed drinking-water
-                services in 2024. For water to count as safely managed,
-                it must come from an improved source on the premises,
-                be available when needed and be free from contamination.
-                This is a global figure, not a measurement of water
-                supply in Muskan Chowk.
-            </p>
-            <p>
-                Source:
-                <a href="https://www.who.int/news-room/fact-sheets/detail/Drinking-water">
-                    World Health Organization – Drinking-water
-                </a>
-            </p>
+            <p>Sustainable Development Goal 6 aims to ensure access to water and sanitation for everyone. A supply that comes only on certain days can affect cooking, cleaning and other household routines. Water also needs to be safe to drink, not just available.</p>
+            <p>The World Health Organization reports that 74% of the world's population used safely managed drinking-water services in 2024. This is a global figure, not a measurement of water supply in Muskan Chowk. Safely managed drinking water must be available when needed and free from contamination.</p>
+            <p>Source: <a href="https://www.who.int/news-room/fact-sheets/detail/Drinking-water">World Health Organization – Drinking-water</a>.</p>
         </section>
-
         <section id="records">
             <h2>Water Supply Records</h2>
-            <p class="demo-warning">
-                DEMO DATA ONLY: These 15 entries are fictional examples
-                used to test the website. They are not survey results
-                and must be replaced with real information before submission.
-            </p>
+            <p class="demo-warning"><strong>Data note:</strong> The entries currently in this project are fictional test examples, not household survey results. They must not be treated as collected research. The twice-weekly pattern and storage description are local context supplied for testing; supply days may differ by neighbourhood.</p>
             <div class="record-controls">
                 <div class="control-group">
                     <label for="record-search">Search records</label>
                     <input type="search" id="record-search" placeholder="Search area, source or reliability">
                 </div>
-
                 <div class="control-group">
                     <label for="source-filter">Filter by water source</label>
-                    <select id="source-filter">
-                        <option value="all">All sources</option>
-                    </select>
+                    <select id="source-filter"><option value="all">All sources</option></select>
                 </div>
-
                 <div class="control-group">
                     <label for="record-sort">Sort by supply days</label>
                     <select id="record-sort">
@@ -102,17 +56,64 @@
                 <h3>Summary of visible records</h3>
                 <p>Loading summary...</p>
             </div>
-            <p id="records-status" role="status" aria-live="polite">
-                Loading records...
-            </p>
+            <p id="records-status" role="status" aria-live="polite">Loading records...</p>
             <div id="records-list" class="records-grid"></div>
         </section>
+        <section id="report">
+            <h2>Add a local update</h2>
+            <p>If you have a water-supply update, you can add it to this browser. Entries added here are saved on this device and are not sent to a server.</p>
+            <form id="record-form" novalidate>
+                <div class="form-grid">
+                    <div class="control-group">
+                        <label for="new-area">Neighbourhood or general area</label>
+                        <input id="new-area" name="area" type="text" required minlength="3" maxlength="80">
+                        <small class="field-error" id="area-error"></small>
+                    </div>
+                    <div class="control-group">
+                        <label for="new-source">Water source</label>
+                        <select id="new-source" name="source" required>
+                            <option value="">Choose a source</option>
+                            <option>Municipal line</option>
+                            <option>Tanker</option>
+                            <option>Private well</option>
+                            <option>Shared well</option>
+                            <option>Other</option>
+                        </select>
+                        <small class="field-error" id="source-error"></small>
+                    </div>
+                    <div class="control-group">
+                        <label for="new-days">Supply days per week</label>
+                        <input id="new-days" name="daysPerWeek" type="number" min="0" max="7" step="1" required>
+                        <small class="field-error" id="days-error"></small>
+                    </div>
+                    <div class="control-group">
+                        <label for="new-duration">Minutes per supply</label>
+                        <input id="new-duration" name="durationMinutes" type="number" min="1" max="1440" step="1" required>
+                        <small class="field-error" id="duration-error"></small>
+                    </div>
+                    <div class="control-group">
+                        <label for="new-reliability">Supply reliability</label>
+                        <select id="new-reliability" name="reliability" required>
+                            <option value="">Choose reliability</option>
+                            <option>Mostly regular</option>
+                            <option>Irregular</option>
+                            <option>Unreliable</option>
+                        </select>
+                        <small class="field-error" id="reliability-error"></small>
+                    </div>
+                    <div class="control-group">
+                        <label for="new-storage">How is water stored?</label>
+                        <input id="new-storage" name="storage" type="text" maxlength="120" placeholder="For example, jars and storage drums">
+                        <small class="field-error" id="storage-error"></small>
+                    </div>
+                </div>
+                <button type="submit">Save update on this device</button>
+                <p id="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
     </main>
-
     <footer>
-        <p>SDG 6: Clean Water and Sanitation</p>
+        <p>Student project · SDG 6: Clean Water and Sanitation</p>
     </footer>
-
 </body>
-
 </html>
